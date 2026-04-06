@@ -1,0 +1,4 @@
+com/passwordmanager/crypto/CryptoServiceTest.class
+com/passwordmanager/api/AuthControllerTest.class
+com/passwordmanager/validation/PasswordValidatorTest.class
+com/passwordmanager/crypto/MasterKeyServiceTest.class
